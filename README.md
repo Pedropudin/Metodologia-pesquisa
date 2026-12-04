@@ -2,7 +2,7 @@
 
 Página simples em HTML + CSS com o conteúdo da atividade de extensão:
 explicação sobre Metodologia Científica em Computação, as 21 pesquisas
-apresentadas na feira, vídeo, galeria de imagens e slides.
+apresentadas na feira, vídeo e slides.
 
 ## Arquivos
 
@@ -15,13 +15,6 @@ docs/
     slides.pdf      → slides para download
 ```
 
-## O que já está pronto
-
-- Texto de introdução e explicação sobre metodologia científica.
-- Sete passos de uma pesquisa, com exemplos e links para as pesquisas da feira.
-- As 21 pesquisas, organizadas em seis temas.
-- Seção "Quatro ideias que apareceram em quase todas as pesquisas".
-- Vídeo do YouTube incorporado.
 
 ## O que ainda falta trocar
 
@@ -39,19 +32,5 @@ docs/
      incorporação do YouTube (`https://www.youtube.com/embed/CODIGO`) e cole no
      atributo `src` do `<iframe>`.
 
-## Como visualizar
+Veja a [página ao vivo](https://pedropudin.github.io/Metodologia-pesquisa/)
 
-Basta abrir `docs/index.html` no navegador. Também é possível rodar um servidor
-local simples a partir de `docs/`:
-
-```bash
-cd docs
-python3 -m http.server 8000
-# depois abra http://localhost:8000
-```
-
-## Publicar no GitHub Pages
-
-1. Envie os arquivos de `docs/` para o repositório.
-2. No GitHub: *Settings* → *Pages* → escolha a branch `main` e a pasta `/docs`.
-3. O site fica em `https://SEU-USUARIO.github.io/Metodologia-pesquisa/`.
