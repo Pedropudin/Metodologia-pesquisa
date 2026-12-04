@@ -1,0 +1,11 @@
+# Artefatos de build do LaTeX (Slides/)
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.nav
+*.out
+*.snm
+*.toc
+*.xdv
+*.synctex.gz

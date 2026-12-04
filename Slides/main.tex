@@ -1,0 +1,751 @@
+% chktex-file 1
+% chktex-file 8
+% chktex-file 11
+% chktex-file 26
+
+% ============================================================================
+%  DataIA-style Beamer template with ICMC branding
+%  Compile with XeLaTeX (required by fontspec and polyglossia)
+% ============================================================================
+
+\documentclass[11pt, aspectratio=169]{beamer}
+
+\usepackage{fontspec}
+\usepackage{polyglossia}
+\setmainlanguage{portuguese}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric}
+
+% ============================================================================
+%  CUSTOMIZATION
+% ============================================================================
+
+% — Fonts —————————————————————--
+\setmainfont{Raleway}[
+    Extension = .otf,
+    UprightFont = *-Regular,
+    BoldFont = *-Bold,
+    ItalicFont = *-RegularItalic,
+    BoldItalicFont = *-BoldItalic,
+]
+\newfontfamily\ralewaylight{Raleway}[Extension = .otf, UprightFont = *-Light]
+\newfontfamily\ralewaymedium{Raleway}[Extension = .otf, UprightFont = *-Medium]
+\newfontfamily\ralewaysemibold{Raleway}[Extension = .otf, UprightFont = *-SemiBold]
+
+% — Colors —————————————————————-
+\definecolor{dataiaDarkBlue}{HTML}{253573}
+\definecolor{dataiaBlue}{HTML}{3997D2}
+\definecolor{dataiaGray}{HTML}{4A4949}
+\definecolor{dataiaGreen}{HTML}{B4CC0D}
+\definecolor{dataiaPink}{HTML}{DA398D}
+\definecolor{dataiaOrange}{HTML}{ED700E}
+\definecolor{dataiaWhite}{HTML}{FFFFFF}
+
+% Theme colors taken from the project page.
+\definecolor{themeIA}{HTML}{6C5CE7}
+\definecolor{themeSaude}{HTML}{00A86B}
+\definecolor{themeSeg}{HTML}{E0435A}
+\definecolor{themeCiencia}{HTML}{1F7AE0}
+\definecolor{themeMundo}{HTML}{E08A00}
+\definecolor{themeEdu}{HTML}{B0409A}
+
+% — Logo ——————————————————————
+\newcommand{\logoOnBlue}{Figuras/logo-icmc-branco.png}
+\newcommand{\logoOnWhite}{logo-ICMC.png}
+
+% — Presentation metadata ————————————————-
+\newcommand{\presentationTitle}{Como cientistas da \mbox{computação} descobrem coisas?}
+\newcommand{\presentationSubtitle}{Metodologia Científica em \mbox{Computação}\\[2pt] Feira de Extensão do ICMC-USP}
+\newcommand{\presentationAuthor}{Pedro Martins Oliveira - 13696213}
+\newcommand{\presentationRole}{Metodologia de Pesquisa em Computação}
+\newcommand{\presentationDate}{04/12/2026}
+
+% ============================================================================
+%  BEAMER CONFIGURATION
+% ============================================================================
+
+\setbeamertemplate{navigation symbols}{}
+\setbeamercolor{background canvas}{bg=white}
+\setbeamertemplate{footline}{}
+\setbeamertemplate{headline}{}
+\setbeamercolor{frametitle}{fg=dataiaDarkBlue}
+\setbeamerfont{frametitle}{size=\Large}
+\setbeamercolor{block title}{bg=dataiaDarkBlue,fg=white}
+\setbeamercolor{block body}{bg=dataiaDarkBlue!8,fg=black}
+\setbeamercolor{itemize item}{fg=dataiaBlue}
+\setbeamercolor{itemize subitem}{fg=dataiaBlue}
+\setbeamercolor{takeaway}{bg=dataiaDarkBlue,fg=white}
+
+\newlength{\slidewidth}
+\newlength{\slideheight}
+\setlength{\slidewidth}{\the\paperwidth}
+\setlength{\slideheight}{\the\paperheight}
+
+\newcommand{\slideLogo}[1]{%
+    \begin{tikzpicture}[remember picture, overlay]
+        \node[anchor=south east, xshift=-0.4cm, yshift=0.3cm] at (current page.south east) {%
+            \includegraphics[height=0.7cm]{#1}%
+        };
+    \end{tikzpicture}%
+}
+
+\setbeamertemplate{frametitle}{
+    \begin{tikzpicture}[remember picture, overlay]
+        \fill[dataiaDarkBlue] (current page.north west) rectangle
+            ([yshift=-1.7cm]current page.north east);
+        \node[anchor=west, text=white, font=\ralewaysemibold\Large, xshift=0.7cm]
+            at ([yshift=-0.85cm]current page.north west) {\insertframetitle};
+    \end{tikzpicture}
+    \slideLogo{\logoOnWhite}
+    \vspace{1.9cm}
+}
+
+% Full-bleed cover slide.
+\newcommand{\titleSlide}{%
+\begin{frame}[plain]
+    \begin{tikzpicture}[remember picture, overlay]
+        \fill[dataiaDarkBlue] (current page.south west) rectangle (current page.north east);
+
+        \node[anchor=north east, text=white, font=\ralewaylight\small, xshift=-0.6cm, yshift=-0.5cm]
+            at (current page.north east) {\presentationDate};
+
+        \node[text=white, font=\ralewaysemibold\huge, align=center, text width=0.82\slidewidth]
+            at ([yshift=1.05cm]current page.center) {\hyphenpenalty=10000\exhyphenpenalty=10000 \presentationTitle};
+
+        \draw[dataiaOrange, line width=1.5pt]
+            ([xshift=-1.8cm, yshift=-0.35cm]current page.center) --
+            ([xshift=1.8cm, yshift=-0.35cm]current page.center);
+
+        \node[text=white, font=\ralewaylight\large, align=center, text width=0.8\slidewidth]
+            at ([yshift=-1.15cm]current page.center) {\hyphenpenalty=10000\exhyphenpenalty=10000 \presentationSubtitle};
+
+        \node[anchor=south west, text=white, font=\ralewaymedium\small, xshift=0.6cm, yshift=0.85cm]
+            at (current page.south west) {\presentationAuthor};
+        \node[anchor=south west, text=white, font=\ralewaylight\footnotesize, xshift=0.6cm, yshift=0.3cm]
+            at (current page.south west) {\presentationRole};
+    \end{tikzpicture}
+    \slideLogo{\logoOnBlue}
+\end{frame}
+}
+
+% Full-bleed section divider. Kept for future use.
+\newcommand{\sectionSlide}[1]{%
+\begin{frame}[plain]
+    \begin{tikzpicture}[remember picture, overlay]
+        \fill[dataiaDarkBlue] (current page.south west) rectangle (current page.north east);
+        \node[text=white, font=\ralewaysemibold\LARGE, align=center, text width=0.7\slidewidth]
+            at (current page.center) {#1};
+    \end{tikzpicture}
+    \slideLogo{\logoOnBlue}
+\end{frame}
+}
+
+% — Slide helpers ———————————————————
+
+% Colored block: \topicblock{color}{title}{body}
+\newcommand{\topicblock}[3]{%
+    \begingroup
+    \setbeamercolor{block title}{bg=#1,fg=white}%
+    \setbeamercolor{block body}{bg=#1!9,fg=black}%
+    \begin{block}{#2}#3\end{block}%
+    \endgroup
+}
+
+% Numbered step card used on the "7 passos" slide.
+\newcommand{\stepcard}[2]{%
+    \begin{tikzpicture}[baseline=(n.base)]
+        \node[rounded corners=4pt, fill=dataiaDarkBlue, text=white,
+              minimum width=3.35cm, minimum height=1.55cm, text width=3.0cm,
+              align=left, inner sep=5pt] (n) {%
+            \hyphenpenalty=10000\exhyphenpenalty=10000
+            \textbf{\large #1}\\[2pt]
+            {\footnotesize #2}%
+        };
+    \end{tikzpicture}%
+}
+
+% Large statistic: \bigstat{color}{number}{label}
+\newcommand{\bigstat}[3]{%
+    \begin{tikzpicture}[baseline=(n.base)]
+        \node[rounded corners=6pt, fill=#1!10, draw=#1, line width=0.8pt,
+              minimum width=5.6cm, minimum height=2.9cm, align=center,
+              inner sep=8pt] (n) {%
+            {\fontsize{38}{42}\selectfont\ralewaysemibold\color{#1}#2}\\[2pt]
+            {\small\color{dataiaGray}#3}%
+        };
+    \end{tikzpicture}%
+}
+
+% Dark takeaway strip. Width leaves the bottom-right logo area free.
+\newenvironment{takeaway}{%
+    \begin{beamercolorbox}[wd=0.86\textwidth,sep=6pt]{takeaway}%
+    \footnotesize
+}{%
+    \end{beamercolorbox}%
+}
+
+% Small gray source/context line.
+\newcommand{\context}[1]{{\footnotesize\color{dataiaGray}#1}}
+
+% ============================================================================
+%  SLIDES
+% ============================================================================
+\begin{document}
+
+% 1 ————————————————————————-
+\titleSlide
+
+% 2 ————————————————————————-
+\begin{frame}[t]
+    \frametitle{“Acho que funciona” não é resposta}
+    \begin{columns}[c]
+        \begin{column}{0.47\textwidth}
+            {\Large Ciência é um jeito \textbf{organizado} de responder perguntas.}
+
+            \vspace{0.3cm}
+            {\small Em vez de “eu acho que funciona”, o cientista usa o método científico para testar sua hipótese e garantir que outras pessoas possam conferir.}
+
+            \vspace{0.3cm}
+            \begin{takeaway}
+                Metodologia é o \textbf{manual} desse processo.
+            \end{takeaway}
+        \end{column}
+        \begin{column}{0.47\textwidth}
+            \centering
+            \begin{tikzpicture}[node distance=0.42cm]
+                \node[rounded corners=6pt, fill=dataiaBlue!12, draw=dataiaBlue,
+                      text width=3.9cm, align=center, inner sep=7pt] (a)
+                      {\textbf{Pergunta}};
+                \node[rounded corners=6pt, fill=dataiaBlue!12, draw=dataiaBlue,
+                      text width=3.9cm, align=center, inner sep=7pt, below=of a] (b)
+                      {\textbf{Teste justo}};
+                \node[rounded corners=6pt, fill=dataiaBlue!12, draw=dataiaBlue,
+                      text width=3.9cm, align=center, inner sep=7pt, below=of b] (c)
+                      {\textbf{Medição}};
+                \node[rounded corners=6pt, fill=dataiaDarkBlue, text=white,
+                      text width=3.9cm, align=center, inner sep=7pt, below=of c] (d)
+                      {\textbf{Conclusão}};
+                \draw[-{Latex[length=2mm]}, dataiaGray, line width=0.8pt] (a) -- (b);
+                \draw[-{Latex[length=2mm]}, dataiaGray, line width=0.8pt] (b) -- (c);
+                \draw[-{Latex[length=2mm]}, dataiaGray, line width=0.8pt] (c) -- (d);
+            \end{tikzpicture}
+        \end{column}
+    \end{columns}
+\end{frame}
+
+% 3 ————————————————————————-
+\begin{frame}[t]
+    \frametitle{Na computação, o laboratório é o computador}
+    \begin{itemize}
+        \item Na química, tubos de ensaio. Na computação, \textbf{dados, programas e modelos}.
+        \item Dá para repetir um experimento milhares de vezes em minutos.
+        \item Mas é muito fácil \textbf{testar do jeito errado} e se enganar.
+    \end{itemize}
+
+    \vspace{0.25cm}
+    \begin{takeaway}
+        Poder de repetição exige mais cuidado com o método.
+    \end{takeaway}
+\end{frame}
+
+% 4 ————————————————————————-
+\begin{frame}[t]
+    \frametitle{O ChatGPT ajuda a estudar?}
+    \begin{center}
+        \context{Quase 1.000 alunos do ensino médio ; mesma prova ; dois grupos}
+    \end{center}
+
+    \begin{columns}[c]
+        \begin{column}{0.47\textwidth}
+            \topicblock{dataiaOrange}{IA que entrega a resposta pronta}
+            {\centering\fontsize{26}{30}\selectfont\ralewaysemibold\color{dataiaOrange}$-17\%$\\[1pt]
+             {\small\color{dataiaGray}na prova sem consulta}}
+        \end{column}
+        \begin{column}{0.47\textwidth}
+            \topicblock{themeSaude}{IA que só dá dicas}
+            {\centering\fontsize{22}{26}\selectfont\ralewaysemibold\color{themeSaude}EMPATE\\[1pt]
+             {\small\color{dataiaGray}com quem não usou IA}}
+        \end{column}
+    \end{columns}
+\end{frame}
+
+% 5 ————————————————————————-
+\begin{frame}[t]
+    \frametitle{Os 7 passos de uma pesquisa}
+    {\small Toda pesquisa em computação passa, mais ou menos, por estas etapas:}
+
+    \vspace{0.25cm}
+    \centering
+    \stepcard{1}{Pergunta curiosa}\hfill
+    \stepcard{2}{Ver o que já se sabe}\hfill
+    \stepcard{3}{Uma hipótese}\hfill
+    \stepcard{4}{Um teste justo}
+
+    \vspace{0.3cm}
+    \stepcard{5}{Medir os resultados}\hfill
+    \stepcard{6}{Assumir os limites}\hfill
+    \stepcard{7}{Compartilhar}\hfill
+    \begin{tikzpicture}[baseline=(n.base)]
+        \node[minimum width=3.35cm, minimum height=1.55cm] (n) {};
+    \end{tikzpicture}
+\end{frame}
+
+% 6 ————————————————————————-
+\begin{frame}[t]
+    \frametitle{Passo 1 — Uma pergunta curiosa}
+    \begin{center}
+        \context{PASSO 1 DE 7}
+    \end{center}
+
+    \begin{block}{A pergunta de um dos grupos}
+        \centering
+        {\Large “Dá para saber que uma mina vai desmoronar \textbf{antes} de ela desmoronar?”}
+    \end{block}
+
+    \vspace{0.3cm}
+    \begin{itemize}
+        \item Parece coisa de filme, mas é \textbf{científica}: dá para testar com dados de sensores.
+        \item Boa pergunta é \textbf{específica} e pode ser respondida com evidência.
+        \item Pergunta vaga gera resposta vaga. Pergunta clara gera pesquisa.
+    \end{itemize}
+\end{frame}
+
+% 7 ————————————————————————-
+\begin{frame}[t]
+    \frametitle{Passo 2 — Ver o que já se sabe}
+    \begin{columns}[c]
+        \begin{column}{0.40\textwidth}
+            \centering
+            {\fontsize{38}{42}\selectfont\ralewaysemibold\color{dataiaOrange}LACUNA}
+
+            \vspace{0.15cm}
+            {\footnotesize\color{dataiaGray}o pedaço que ninguém respondeu ainda}
+        \end{column}
+        \begin{column}{0.56\textwidth}
+            \begin{itemize}
+                \item O cientista lê o que outros já descobriram.
+                \item Um grupo que estudou dengue viu que ninguém media separadamente o \textbf{início} do surto.
+                \item Avisar que o surto já começou não ajuda. \textbf{Avisar antes}, sim.
+            \end{itemize}
+        \end{column}
+    \end{columns}
+
+    \vspace{0.35cm}
+    \begin{takeaway}
+        \textbf{G03:} prever o início de um surto é diferente — e mais útil — do que prever sua continuação.
+    \end{takeaway}
+\end{frame}
+
+% 8 ————————————————————————-
+\begin{frame}[t]
+    \frametitle{Passo 3 — Uma hipótese}
+    {\Large Um palpite que \textbf{pode ser testado} e \textbf{pode dar errado}.}
+
+    \vspace{0.15cm}
+    {\small Se não pode dar errado, não é hipótese: é opinião.}
+
+    \vspace{0.55cm}
+    \centering
+    \begin{tikzpicture}[node distance=0.28cm]
+        \node[rounded corners=6pt, fill=themeIA!12, draw=themeIA,
+              text width=2.7cm, align=center, inner sep=6pt] (a) {\textbf{Nome}};
+        \node[rounded corners=6pt, fill=themeIA!12, draw=themeIA,
+              text width=2.7cm, align=center, inner sep=6pt, right=of a] (b) {\textbf{Conexões}};
+        \node[rounded corners=6pt, fill=themeIA!12, draw=themeIA,
+              text width=2.7cm, align=center, inner sep=6pt, right=of b] (c) {\textbf{Assunto}};
+        \node[right=0.35cm of c, font=\Large\color{themeIA}] (plus) {+};
+        \node[rounded corners=6pt, fill=themeIA, text=white,
+              text width=1.8cm, align=center, inner sep=6pt, right=0.35cm of plus] (d)
+              {\textbf{3 pistas}};
+        \draw[-{Latex[length=2mm]}, themeIA, line width=0.8pt] (a) -- (b);
+        \draw[-{Latex[length=2mm]}, themeIA, line width=0.8pt] (b) -- (c);
+    \end{tikzpicture}
+
+    \vspace{0.55cm}
+    \begin{takeaway}
+        \textbf{G21:} “Juntar três pistas acerta mais do que usar uma só.” Ainda estão testando — e está tudo bem: ciência é isso.
+    \end{takeaway}
+\end{frame}
+
+% 9 ————————————————————————-
+\begin{frame}[t]
+    \frametitle{Passo 4 — Um teste justo}
+    \begin{center}
+        {\Large\ralewaysemibold\color{dataiaDarkBlue}Mude \textbf{uma coisa} por vez.}
+    \end{center}
+
+    \vspace{0.15cm}
+    {\small Comparar opções nas mesmas condições. Se mudar duas coisas, não dá para saber qual causou o resultado.}
+
+    \vspace{0.35cm}
+    \begin{columns}[T]
+        \begin{column}{0.47\textwidth}
+            \topicblock{themeMundo}{Mesma foto, mesmo restaurador}
+            {\small Só o tipo de treino muda. \textbf{G18}}
+        \end{column}
+        \begin{column}{0.47\textwidth}
+            \topicblock{themeSeg}{Cuidado: vazamento de dados}
+            {\small A IA espia no treino o que não teria na vida real. \textbf{G07}}
+        \end{column}
+    \end{columns}
+
+    \vspace{0.3cm}
+    \begin{takeaway}
+        Vazamento é como estudar com o gabarito: parece que tirou dez, mas na prova de verdade não sabe nada.
+    \end{takeaway}
+\end{frame}
+
+% 10 ————————————————————————
+\begin{frame}[t]
+    \frametitle{Passo 5 — Medir os resultados}
+    \begin{center}
+        {\Large Números, não impressões.}
+    \end{center}
+
+    \vspace{0.3cm}
+    \begin{columns}[c]
+        \begin{column}{0.47\textwidth}
+            \centering
+            \bigstat{themeSaude}{69\%}{Japiim · perguntas com números}
+        \end{column}
+        \begin{column}{0.47\textwidth}
+            \centering
+            \bigstat{themeSeg}{0}{ChatGPT · Gemini · Claude}
+        \end{column}
+    \end{columns}
+
+    \vspace{0.2cm}
+    \begin{takeaway}
+        A IA genérica responde de memória — e memória de IA inventa. O Japiim consulta os dados oficiais antes de responder.
+    \end{takeaway}
+\end{frame}
+
+% 11 ————————————————————————
+\begin{frame}[t]
+    \frametitle{Passo 6 — Assumir os limites}
+    \begin{block}{A frase que fortalece a pesquisa}
+        \centering
+        {\Large “É um \textbf{ajudante}, não um \textbf{juiz}.”}
+    \end{block}
+
+    \vspace{0.35cm}
+    {\small O detector de fake news do \textbf{G14} se confunde com:}
+
+    \vspace{0.2cm}
+    \begin{columns}[T]
+        \begin{column}{0.31\textwidth}
+            \topicblock{themeCiencia}{Ironia}{\centering\small “Adorei” pode não ser elogio.}
+        \end{column}
+        \begin{column}{0.31\textwidth}
+            \topicblock{themeCiencia}{Textos curtos}{\centering\small Pouco texto, pouca pista.}
+        \end{column}
+        \begin{column}{0.31\textwidth}
+            \topicblock{themeCiencia}{Assuntos novos}{\centering\small O que ele nunca viu.}
+        \end{column}
+    \end{columns}
+
+    \vspace{0.25cm}
+    \begin{takeaway}
+        Ele aprende padrões de escrita, mas não checa os fatos. Dizer isso não enfraquece a pesquisa: torna ela confiável.
+    \end{takeaway}
+\end{frame}
+
+% 12 ————————————————————————
+\begin{frame}[t]
+    \frametitle{Passo 7 — Compartilhar}
+    \begin{columns}[c]
+        \begin{column}{0.5\textwidth}
+            {\small Em 1999, uma sonda de US\$ 125 milhões se perdeu em Marte porque uma equipe usava \textbf{libras} e a outra, \textbf{newtons}.}
+
+            \vspace{0.2cm}
+            {\small Os dados existiam. Faltava explicar o que significavam.}
+        \end{column}
+        \begin{column}{0.46\textwidth}
+            \centering
+            \begin{tikzpicture}
+                \foreach \fletter/\x in {F/0, A/1.55, I/3.1, R/4.65} {
+                    \node[rounded corners=5pt, fill=dataiaDarkBlue, text=white,
+                          minimum width=1.35cm, minimum height=1.2cm, inner sep=2pt,
+                          font=\Large\ralewaysemibold] at (\x,0) {\fletter};
+                }
+            \end{tikzpicture}
+
+            \vspace{0.15cm}
+            {\scriptsize\color{dataiaGray}Fácil de encontrar · Acessível\\ Interoperável · Reutilizável}
+        \end{column}
+    \end{columns}
+
+    \vspace{0.45cm}
+    \begin{takeaway}
+        \textbf{G05 · princípios FAIR:} ciência boa é ciência que outras pessoas conseguem conferir e reaproveitar.
+    \end{takeaway}
+\end{frame}
+
+% 13 ————————————————————————
+\begin{frame}[t]
+    \frametitle{As 21 pesquisas em 6 temas}
+    {\small As pesquisas foram divididas em 6 temas para facilitar. Foram 21 pesquisas e os temas são:}
+
+    \vspace{0.35cm}
+    \begin{columns}[T]
+        \begin{column}{0.31\textwidth}
+            \topicblock{themeIA}{IA e linguagem}{\centering\scriptsize G01 · G08 · G12 · G21}
+        \end{column}
+        \begin{column}{0.31\textwidth}
+            \topicblock{themeSaude}{Computação e saúde}{\centering\scriptsize G03 · G15 · G16}
+        \end{column}
+        \begin{column}{0.31\textwidth}
+            \topicblock{themeSeg}{Segurança e segredos}{\centering\scriptsize G11 · G13 · G17}
+        \end{column}
+    \end{columns}
+
+    \vspace{0.3cm}
+    \begin{columns}[T]
+        \begin{column}{0.31\textwidth}
+            \topicblock{themeCiencia}{Ciência e ética}{\centering\scriptsize G05 · G07 · G09 · G10 · G14}
+        \end{column}
+        \begin{column}{0.31\textwidth}
+            \topicblock{themeMundo}{Imagens e sons}{\centering\scriptsize G04 · G18 · G20}
+        \end{column}
+        \begin{column}{0.31\textwidth}
+            \topicblock{themeEdu}{Educação}{\centering\scriptsize G02 · G06 · G19}
+        \end{column}
+    \end{columns}
+\end{frame}
+
+% 14 ————————————————————————
+\begin{frame}[t]
+    \frametitle{IA e linguagem}
+    \begin{columns}[T]
+        \begin{column}{0.47\textwidth}
+            \topicblock{themeIA}{G01 · Por que o ChatGPT responde?}
+            {\footnotesize Contas, pesos e a próxima palavra mais provável.}
+        \end{column}
+        \begin{column}{0.47\textwidth}
+            \topicblock{themeIA}{G08 · IA de empresa vs. IA aberta}
+            {\footnotesize O código caro é sempre melhor? Teste nas mesmas tarefas.}
+        \end{column}
+    \end{columns}
+
+    \vspace{0.25cm}
+    \begin{columns}[T]
+        \begin{column}{0.47\textwidth}
+            \topicblock{themeIA}{G12 · Detectores funcionam em português?}
+            {\footnotesize A maioria foi feita para o inglês — e pode acusar injustamente.}
+        \end{column}
+        \begin{column}{0.47\textwidth}
+            \topicblock{themeIA}{G21 · De qual “manga” você fala?}
+            {\footnotesize Contexto, três pistas e dois “João Silva”.}
+        \end{column}
+    \end{columns}
+
+    \vspace{0.3cm}
+    \begin{takeaway}
+        \textbf{IA não é mágica: é matemática e padrões.} Saber disso é o que permite usá-la com senso crítico.
+    \end{takeaway}
+\end{frame}
+
+% 15 ————————————————————————
+\begin{frame}[t]
+    \frametitle{Computação e saúde}
+    \begin{columns}[T]
+        \begin{column}{0.31\textwidth}
+            \topicblock{themeSaude}{G03 · Prever o início da dengue}
+            {\footnotesize 89\% nos surtos que continuam, 47\% nos que começam.}
+        \end{column}
+        \begin{column}{0.31\textwidth}
+            \topicblock{themeSaude}{G15 · Japiim no WhatsApp}
+            {\footnotesize Consulta os dados oficiais antes de responder.}
+        \end{column}
+        \begin{column}{0.31\textwidth}
+            \topicblock{themeSaude}{G16 · Câmera e postura}
+            {\footnotesize 33 pontos do corpo e alerta quando o pescoço inclina.}
+        \end{column}
+    \end{columns}
+
+    \vspace{0.35cm}
+    \begin{center}
+        {\small O número bonito escondia justamente o caso em que ainda dava para agir.}
+    \end{center}
+
+    \vspace{0.2cm}
+    \begin{takeaway}
+        \textbf{A máquina avisa; a pessoa decide.} Em todos os projetos, o humano continua no comando.
+    \end{takeaway}
+\end{frame}
+
+% 16 ————————————————————————
+\begin{frame}[t]
+    \frametitle{Segurança e segredos}
+    \begin{columns}[T]
+        \begin{column}{0.31\textwidth}
+            \topicblock{themeSeg}{G11 · Criptografia}
+            {\footnotesize A Cifra de César, de 2.000 anos, e a ideia que protege seu WhatsApp.}
+        \end{column}
+        \begin{column}{0.31\textwidth}
+            \topicblock{themeSeg}{G13 · Drone enganado?}
+            {\footnotesize O GPS pode mentir. A câmera olha pela janela para conferir.}
+        \end{column}
+        \begin{column}{0.31\textwidth}
+            \topicblock{themeSeg}{G17 · Ofuscação de código}
+            {\footnotesize Bagunçar protege, mas gasta mais bateria. Qual é o ponto certo?}
+        \end{column}
+    \end{columns}
+
+    \vspace{0.4cm}
+    \begin{takeaway}
+        \textbf{Proteger é esconder... mas com um preço.} A pesquisa mede esse equilíbrio.
+    \end{takeaway}
+\end{frame}
+
+% 17 ————————————————————————
+\begin{frame}[t]
+    \frametitle{Ciência confiável e ética}
+    \begin{columns}[T]
+        \begin{column}{0.31\textwidth}
+            \topicblock{themeCiencia}{G05 · FAIR}
+            {\footnotesize Dados que outros conseguem encontrar e reutilizar.}
+        \end{column}
+        \begin{column}{0.31\textwidth}
+            \topicblock{themeCiencia}{G07 · Vazamento}
+            {\footnotesize Tirou dez no treino e zerou na vida real.}
+        \end{column}
+        \begin{column}{0.31\textwidth}
+            \topicblock{themeCiencia}{G09 · Responsabilidade}
+            {\footnotesize Quem responde quando a IA decide?}
+        \end{column}
+    \end{columns}
+
+    \vspace{0.22cm}
+    \begin{columns}[T]
+        \begin{column}{0.47\textwidth}
+            \topicblock{themeCiencia}{G10 · Júri de modelos}
+            {\footnotesize Quando o júri discorda, o caso é difícil.}
+        \end{column}
+        \begin{column}{0.47\textwidth}
+            \topicblock{themeCiencia}{G14 · Caçadores de fake news}
+            {\footnotesize 7.200 notícias checadas. Ajudante, não juiz.}
+        \end{column}
+    \end{columns}
+
+    \vspace{0.22cm}
+    \begin{takeaway}
+        \textbf{Número bonito engana.} Pesquisar é olhar além da média.
+    \end{takeaway}
+\end{frame}
+
+% 18 ————————————————————————
+\begin{frame}[t]
+    \frametitle{Imagens, sons e mundo real}
+    \begin{columns}[T]
+        \begin{column}{0.31\textwidth}
+            \topicblock{themeMundo}{G04 · Limpar áudio}
+            {\footnotesize Filtros clássicos vs. IA: quem preserva mais a voz?}
+        \end{column}
+        \begin{column}{0.31\textwidth}
+            \topicblock{themeMundo}{G18 · Restaurar fotos}
+            {\footnotesize Mesma foto, mesmo restaurador, só o treino muda.}
+        \end{column}
+        \begin{column}{0.31\textwidth}
+            \topicblock{themeMundo}{G20 · Mina que avisa}
+            {\footnotesize A rocha se move antes de ceder. Sensores e IA avisam.}
+        \end{column}
+    \end{columns}
+
+    \vspace{0.4cm}
+    \begin{takeaway}
+        \textbf{A técnica mais nova nem sempre é a melhor.} E ciência é trabalho em equipe.
+    \end{takeaway}
+\end{frame}
+
+% 19 ————————————————————————
+\begin{frame}[t]
+    \frametitle{Educação}
+    \begin{columns}[T]
+        \begin{column}{0.31\textwidth}
+            \topicblock{themeEdu}{G02 · Calculadora do ENEM}
+            {\footnotesize A TRI olha quais questões você acertou. Estimativa com margem de erro.}
+        \end{column}
+        \begin{column}{0.31\textwidth}
+            \topicblock{themeEdu}{G06 · ChatGPT nos estudos}
+            {\footnotesize Resposta pronta atrapalha. Dicas e tentativa ajudam.}
+        \end{column}
+        \begin{column}{0.31\textwidth}
+            \topicblock{themeEdu}{G19 · Pensar como programador}
+            {\footnotesize Jogos podem ensinar a decompor e montar passos.}
+        \end{column}
+    \end{columns}
+
+    \vspace{0.4cm}
+    \begin{takeaway}
+        \textbf{Use a IA como tutor, não como cola.}
+    \end{takeaway}
+\end{frame}
+
+% 20 ————————————————————————
+\begin{frame}[t]
+    \frametitle{Quatro ideias para levar}
+    \begin{columns}[T]
+        \begin{column}{0.47\textwidth}
+            \topicblock{themeIA}{1. IA não é mágica}
+            {\small São contas, padrões aprendidos e engenharia.}
+        \end{column}
+        \begin{column}{0.47\textwidth}
+            \topicblock{themeCiencia}{2. Número bonito engana}
+            {\small 90\% de acerto pode esconder o caso que importa.}
+        \end{column}
+    \end{columns}
+
+    \vspace{0.3cm}
+    \begin{columns}[T]
+        \begin{column}{0.47\textwidth}
+            \topicblock{themeSaude}{3. Teste justo é tudo}
+            {\small Treinar com o passado, testar com o que a IA nunca viu.}
+        \end{column}
+        \begin{column}{0.47\textwidth}
+            \topicblock{dataiaOrange}{4. O humano confere}
+            {\small A máquina ajuda; quem decide é uma pessoa.}
+        \end{column}
+    \end{columns}
+
+    \vspace{0.3cm}
+    \begin{center}
+        \context{Quatro ideias que apareceram em quase todas as 21 pesquisas.}
+    \end{center}
+\end{frame}
+
+% 21 ————————————————————————
+\begin{frame}[t]
+    \frametitle{Ciência é um jeito de olhar o mundo}
+    \begin{columns}[c]
+        \begin{column}{0.58\textwidth}
+            {\Large Perguntar “como eu posso ter certeza?” é o que permite uma sonda chegar em Marte, um drone perceber que está sendo enganado e um robô ajudar uma cidade a se preparar para a dengue.}
+
+            \vspace{0.35cm}
+            \begin{takeaway}
+                Curiosidade é o primeiro passo de toda pesquisa.
+            \end{takeaway}
+
+            \vspace{0.3cm}
+            {\small\color{dataiaGray}Obrigado por assistir!}
+        \end{column}
+        \begin{column}{0.36\textwidth}
+            \centering
+            \begin{tikzpicture}
+                \node[rounded corners=6pt, draw=dataiaDarkBlue, line width=1pt,
+                      minimum width=4.1cm, minimum height=4.1cm, align=center,
+                      fill=dataiaDarkBlue!4, inner sep=8pt] (q) {%
+                    {\Large\color{dataiaDarkBlue}QR code}\\[4pt]
+                    {\footnotesize\color{dataiaGray}da página do projeto}\\[4pt]
+                    {\scriptsize\color{dataiaGray}(inserir aqui)}\\[4pt]
+                    {\scriptsize\color{dataiaGray}Link também na descrição}
+                };
+            \end{tikzpicture}
+        \end{column}
+    \end{columns}
+\end{frame}
+
+\end{document}

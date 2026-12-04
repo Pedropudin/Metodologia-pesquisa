@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Metodologia Científica em Computação | Feira de Extensão do ICMC</title>
+  <meta name="description" content="O que é Metodologia Científica em Computação e um panorama das 21 pesquisas apresentadas na Feira de Extensão do ICMC-USP.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===================== CABEÇALHO ===================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio">
+        <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+        <span class="brand-text">Feira de Extensão</span>
+      </a>
+      <nav class="nav" aria-label="Navegação principal">
+        <a href="#o-que-e">O que é?</a>
+        <a href="#panorama">Pesquisas</a>
+        <a href="#video">Vídeo</a>
+        <a href="#ideias">Ideias</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#slides">Slides</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===================== CAPA ===================== -->
+    <section class="hero" id="inicio">
+      <div class="container hero-inner">
+        <p class="eyebrow">Feira de Extensão · ICMC-USP São Carlos</p>
+        <h1>Metodologia Científica em Computação</h1>
+        <p class="lead">
+          Na Feira de Extensão do ICMC, estudantes de Ciência da Computação
+          mostraram para escolas as pesquisas que estão fazendo. Aqui você
+          entende o que é o método científico na computação e conhece cada uma
+          dessas pesquisas, explicadas sem complicação.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#video">Assistir ao vídeo</a>
+          <a class="btn btn-ghost" href="#panorama">Ver as pesquisas</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>21</b><span>pesquisas</span></div>
+          <div><b>70+</b><span>estudantes</span></div>
+          <div><b>6</b><span>grandes temas</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== O QUE É ===================== -->
+    <section class="section" id="o-que-e">
+      <div class="container">
+        <header class="section-head">
+          <h2>O que é Metodologia Científica em Computação?</h2>
+          <p>
+            Ciência é um jeito organizado de responder perguntas
+            <strong>sem ficar no “achismo”</strong>. Em vez de dizer “acho que
+            funciona”, o cientista monta um teste justo, mede e mostra para os
+            outros conferirem.
+          </p>
+          <p>
+            <strong>Metodologia</strong> é o “manual” desse processo: os passos
+            que fazem uma descoberta ser confiável. Na computação, o laboratório
+            muitas vezes é o próprio computador, e os experimentos usam dados,
+            programas e modelos de inteligência artificial.
+          </p>
+        </header>
+
+        <aside class="note">
+          <h3>Um exemplo do dia a dia</h3>
+          <p>
+            Você ouviu que estudar com o ChatGPT ajuda. Será? Um cientista não
+            confia só na impressão: separa alunos em grupos (com IA, sem IA),
+            aplica a mesma prova e compara as notas. Foi isso que um estudo com
+            quase 1.000 alunos fez — e o resultado surpreendeu
+            (veja a <a href="#g06">pesquisa G06</a>).
+          </p>
+          <p class="note-end">É isso: pergunta → teste justo → medição → conclusão.</p>
+        </aside>
+
+        <h3 class="steps-title">Os passos de uma pesquisa (com exemplos da feira)</h3>
+
+        <div class="cards">
+          <article class="card">
+            <span class="card-icon" aria-hidden="true">🔍</span>
+            <h3>1. Uma pergunta curiosa</h3>
+            <p>
+              Toda pesquisa começa com uma dúvida que dá para investigar.
+            </p>
+            <p class="example">
+              “Dá para saber que uma mina vai desmoronar antes de ela
+              desmoronar?” (<a href="#g20">G20</a>)
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="card-icon" aria-hidden="true">📚</span>
+            <h3>2. Ver o que já se sabe</h3>
+            <p>
+              Ler o que outros pesquisadores já descobriram e achar a
+              <strong>lacuna</strong>: o pedaço que ninguém respondeu ainda.
+            </p>
+            <p class="example">
+              Nenhum estudo media separadamente o <em>início</em> de um surto de
+              dengue (<a href="#g03">G03</a>).
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="card-icon" aria-hidden="true">💡</span>
+            <h3>3. Uma hipótese</h3>
+            <p>
+              Um palpite que pode ser testado e pode dar errado.
+            </p>
+            <p class="example">
+              “Juntar três pistas acerta mais do que usar uma só.”
+              (<a href="#g21">G21</a>)
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="card-icon" aria-hidden="true">🧪</span>
+            <h3>4. Um teste justo</h3>
+            <p>
+              Comparar opções nas mesmas condições, mudando só uma coisa por vez,
+              e não deixar a IA “colar”.
+            </p>
+            <p class="example">
+              Mesma foto, mesmo restaurador, muda só o treino
+              (<a href="#g18">G18</a>). Cuidado com o “vazamento de dados”
+              (<a href="#g07">G07</a>).
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="card-icon" aria-hidden="true">📊</span>
+            <h3>5. Medir os resultados</h3>
+            <p>
+              Usar números (métricas) para comparar, e não só a impressão.
+            </p>
+            <p class="example">
+              O robô Japiim acertou bem mais os números de dengue que IAs
+              genéricas (<a href="#g15">G15</a>).
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="card-icon" aria-hidden="true">⚖️</span>
+            <h3>6. Assumir os limites</h3>
+            <p>
+              Dizer com honestidade onde a pesquisa ainda falha.
+            </p>
+            <p class="example">
+              O detector de fake news se confunde com ironia: é um ajudante, não
+              um juiz (<a href="#g14">G14</a>).
+            </p>
+          </article>
+
+          <article class="card">
+            <span class="card-icon" aria-hidden="true">📝</span>
+            <h3>7. Compartilhar</h3>
+            <p>
+              Publicar o método e os dados para que outros possam repetir e
+              conferir.
+            </p>
+            <p class="example">
+              Os princípios FAIR deixam os dados fáceis de achar e reaproveitar
+              (<a href="#g05">G05</a>).
+            </p>
+          </article>
+        </div>
+
+        <figure class="figure">
+          <img src="assets/placeholder.svg" alt="Espaço reservado para uma imagem que ilustre o método científico na computação." loading="lazy">
+          <figcaption>Espaço para imagem: substitua por um esquema do método científico.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===================== PANORAMA ===================== -->
+    <section class="section section-alt" id="panorama">
+      <div class="container">
+        <header class="section-head">
+          <h2>As 21 pesquisas apresentadas</h2>
+          <p>
+            Cada grupo da disciplina transformou sua pesquisa numa apresentação
+            para estudantes do ensino fundamental e médio. Conheça os trabalhos,
+            organizados por tema.
+          </p>
+        </header>
+
+        <div class="theme-group">
+          <h3 class="group-title">🤖 IA e linguagem</h3>
+          <div class="grid grid-3">
+            <article class="work-card theme-ia" id="g01">
+              <div class="work-top"><span class="tag">IA e linguagem</span><span class="code">G01</span></div>
+              <h3>O que acontece quando você aperta Enter no ChatGPT?</h3>
+              <p>Da continha de um neurônio artificial até uma conversa inteira: a matemática por trás da IA.</p>
+            </article>
+            <article class="work-card theme-ia" id="g08">
+              <div class="work-top"><span class="tag">IA e linguagem</span><span class="code">G08</span></div>
+              <h3>IA de empresa ou IA aberta: qual programa melhor?</h3>
+              <p>IAs também escrevem programas. Mas o código que elas escrevem é bom?</p>
+            </article>
+            <article class="work-card theme-ia" id="g12">
+              <div class="work-top"><span class="tag">IA e linguagem</span><span class="code">G12</span></div>
+              <h3>Os detectores de “texto feito por IA” funcionam em português?</h3>
+              <p>Existem ferramentas que dizem se um texto foi escrito pelo ChatGPT. Mas dá para confiar nelas?</p>
+            </article>
+            <article class="work-card theme-ia" id="g21">
+              <div class="work-top"><span class="tag">IA e linguagem</span><span class="code">G21</span></div>
+              <h3>Como a IA sabe de qual “manga” você está falando?</h3>
+              <p>Fruta ou parte da camisa? E como saber se dois “João Silva” são a mesma pessoa?</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="theme-group">
+          <h3 class="group-title">🩺 Computação e saúde</h3>
+          <div class="grid grid-3">
+            <article class="work-card theme-saude" id="g03">
+              <div class="work-top"><span class="tag">Computação e saúde</span><span class="code">G03</span></div>
+              <h3>Dá para prever um surto de dengue antes dele começar?</h3>
+              <p>Inteligência artificial e dados públicos para avisar as cidades com meses de antecedência.</p>
+            </article>
+            <article class="work-card theme-saude" id="g15">
+              <div class="work-top"><span class="tag">Computação e saúde</span><span class="code">G15</span></div>
+              <h3>Um robô no WhatsApp que responde sobre dengue com dados reais</h3>
+              <p>Os dados oficiais sobre dengue existem, mas são difíceis de consultar. E se bastasse mandar uma mensagem?</p>
+            </article>
+            <article class="work-card theme-saude" id="g16">
+              <div class="work-top"><span class="tag">Computação e saúde</span><span class="code">G16</span></div>
+              <h3>Uma câmera que cuida da postura do dentista</h3>
+              <p>Mais de 65% dos dentistas relatam dores crônicas. A IA pode avisar antes de machucar.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="theme-group">
+          <h3 class="group-title">🔐 Segurança e segredos</h3>
+          <div class="grid grid-3">
+            <article class="work-card theme-seg" id="g11">
+              <div class="work-top"><span class="tag">Segurança e segredos</span><span class="code">G11</span></div>
+              <h3>Como mandar uma mensagem que só seu amigo entende?</h3>
+              <p>A Cifra de César, usada há mais de 2.000 anos, e a ideia que protege seu WhatsApp hoje.</p>
+            </article>
+            <article class="work-card theme-seg" id="g13">
+              <div class="work-top"><span class="tag">Segurança e segredos</span><span class="code">G13</span></div>
+              <h3>Como saber se um drone está sendo enganado?</h3>
+              <p>O GPS pode mentir. A ideia: fazer o drone “olhar pela janela” para conferir.</p>
+            </article>
+            <article class="work-card theme-seg" id="g17">
+              <div class="work-top"><span class="tag">Segurança e segredos</span><span class="code">G17</span></div>
+              <h3>O código secreto dos aplicativos</h3>
+              <p>Como os criadores de jogos e apps escondem seus segredos de hackers.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="theme-group">
+          <h3 class="group-title">🧪 Ciência confiável e ética</h3>
+          <div class="grid grid-3">
+            <article class="work-card theme-ciencia" id="g05">
+              <div class="work-top"><span class="tag">Ciência confiável</span><span class="code">G05</span></div>
+              <h3>Por que não basta publicar os dados?</h3>
+              <p>Uma sonda de 125 milhões de dólares se perdeu em Marte por causa de uma unidade de medida.</p>
+            </article>
+            <article class="work-card theme-ciencia" id="g07">
+              <div class="work-top"><span class="tag">Ciência confiável</span><span class="code">G07</span></div>
+              <h3>Tirar 10 no treino e zerar na vida real</h3>
+              <p>Um algoritmo pode acertar quase tudo e mesmo assim não servir para nada?</p>
+            </article>
+            <article class="work-card theme-ciencia" id="g09">
+              <div class="work-top"><span class="tag">Ciência confiável</span><span class="code">G09</span></div>
+              <h3>Quando a IA decide, quem é o responsável?</h3>
+              <p>Algoritmos já ajudam a decidir coisas importantes. E se eles forem injustos?</p>
+            </article>
+            <article class="work-card theme-ciencia" id="g10">
+              <div class="work-top"><span class="tag">Ciência confiável</span><span class="code">G10</span></div>
+              <h3>Quando os palpites discordam: os casos difíceis da IA</h3>
+              <p>Se vários modelos de IA dão respostas muito diferentes, o problema é difícil. O que fazer?</p>
+            </article>
+            <article class="work-card theme-ciencia" id="g14">
+              <div class="work-top"><span class="tag">Ciência confiável</span><span class="code">G14</span></div>
+              <h3>Caçadores de Fake News</h3>
+              <p>Como um computador aprende a desconfiar de um post no Instagram e no Facebook.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="theme-group">
+          <h3 class="group-title">🌎 Imagens, sons e mundo real</h3>
+          <div class="grid grid-3">
+            <article class="work-card theme-mundo" id="g04">
+              <div class="work-top"><span class="tag">Mundo real</span><span class="code">G04</span></div>
+              <h3>Como tirar o chiado de uma gravação?</h3>
+              <p>Filtros matemáticos clássicos contra inteligência artificial: quem limpa melhor um áudio?</p>
+            </article>
+            <article class="work-card theme-mundo" id="g18">
+              <div class="work-top"><span class="tag">Mundo real</span><span class="code">G18</span></div>
+              <h3>A IA consegue restaurar fotos antigas rasgadas?</h3>
+              <p>Fotos guardam histórias. E quando elas se danificam?</p>
+            </article>
+            <article class="work-card theme-mundo" id="g20">
+              <div class="work-top"><span class="tag">Mundo real</span><span class="code">G20</span></div>
+              <h3>Dá para uma mina avisar antes de desmoronar?</h3>
+              <p>Sensores e inteligência artificial para deixar o trabalho nas minas mais seguro.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="theme-group">
+          <h3 class="group-title">🎓 Educação</h3>
+          <div class="grid grid-3">
+            <article class="work-card theme-edu" id="g02">
+              <div class="work-top"><span class="tag">Educação</span><span class="code">G02</span></div>
+              <h3>Quanto eu tiraria no ENEM?</h3>
+              <p>Um site gratuito que estima sua nota do ENEM a partir das suas respostas.</p>
+            </article>
+            <article class="work-card theme-edu" id="g06">
+              <div class="work-top"><span class="tag">Educação</span><span class="code">G06</span></div>
+              <h3>O ChatGPT ajuda ou atrapalha a estudar?</h3>
+              <p>O que os estudos científicos dizem sobre usar IA nos estudos, e qual é o jeito certo.</p>
+            </article>
+            <article class="work-card theme-edu" id="g19">
+              <div class="work-top"><span class="tag">Educação</span><span class="code">G19</span></div>
+              <h3>Dá para aprender a pensar como programador jogando?</h3>
+              <p>Jogos digitais como ferramenta para ensinar a resolver problemas passo a passo.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== VÍDEO ===================== -->
+    <section class="section" id="video">
+      <div class="container">
+        <header class="section-head">
+          <h2>Vídeo de apresentação</h2>
+          <p>
+            Uma explicação de 10 a 15 minutos sobre metodologia científica e um
+            passeio rápido por todos os trabalhos da feira.
+          </p>
+        </header>
+
+        <!--
+          PARA TROCAR O VÍDEO:
+          1. Abra o vídeo no YouTube, clique em "Compartilhar" > "Incorporar".
+          2. Copie o endereço que aparece em src="..." e cole no iframe abaixo.
+          O formato é: https://www.youtube.com/embed/CODIGO_DO_VIDEO
+        -->
+        <div class="video-wrapper">
+          <iframe
+            src="https://www.youtube.com/embed/RuUEq4oFrig"
+            title="Vídeo de apresentação da Feira de Extensão"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+            loading="lazy"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== IDEIAS ===================== -->
+    <section class="section" id="ideias">
+      <div class="container">
+        <header class="section-head">
+          <h2>Quatro ideias que apareceram em quase todas as pesquisas</h2>
+          <p>
+            Um resumo do que a feira nos ensinou sobre ciência, tecnologia e
+            pensamento crítico.
+          </p>
+        </header>
+
+        <div class="cards">
+          <article class="card">
+            <span class="card-icon" aria-hidden="true">🤖</span>
+            <h3>IA não é mágica</h3>
+            <p>
+              São contas, padrões aprendidos com exemplos e muita engenharia.
+              Saber disso ajuda a usar com senso crítico.
+            </p>
+          </article>
+          <article class="card">
+            <span class="card-icon" aria-hidden="true">📊</span>
+            <h3>Número bonito engana</h3>
+            <p>
+              Um modelo pode “acertar 90%” e falhar justo no caso que importa.
+              Pesquisar é olhar além da média.
+            </p>
+          </article>
+          <article class="card">
+            <span class="card-icon" aria-hidden="true">🧪</span>
+            <h3>Teste justo é tudo</h3>
+            <p>
+              Treinar com o passado, testar com o que a IA nunca viu, mudar uma
+              coisa por vez.
+            </p>
+          </article>
+          <article class="card">
+            <span class="card-icon" aria-hidden="true">🧑‍⚖️</span>
+            <h3>O humano confere</h3>
+            <p>
+              Em quase todos os projetos, a máquina ajuda e quem decide é uma
+              pessoa: médico, gestor, operador, você.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== GALERIA ===================== -->
+    <section class="section section-alt" id="galeria">
+      <div class="container">
+        <header class="section-head">
+          <h2>Imagens da feira</h2>
+          <p>
+            Fotos e esquemas que ajudam a contar a história da atividade.
+            Troque os arquivos indicados pelas suas próprias imagens.
+          </p>
+        </header>
+
+        <div class="grid grid-3 gallery">
+          <figure class="figure">
+            <img src="assets/placeholder.svg" alt="Espaço para foto 1 da feira." loading="lazy">
+            <figcaption>Legenda da imagem 1 — troque por <code>assets/imagem-1.jpg</code>.</figcaption>
+          </figure>
+          <figure class="figure">
+            <img src="assets/placeholder.svg" alt="Espaço para foto 2 da feira." loading="lazy">
+            <figcaption>Legenda da imagem 2 — troque por <code>assets/imagem-2.jpg</code>.</figcaption>
+          </figure>
+          <figure class="figure">
+            <img src="assets/placeholder.svg" alt="Espaço para foto 3 da feira." loading="lazy">
+            <figcaption>Legenda da imagem 3 — troque por <code>assets/imagem-3.jpg</code>.</figcaption>
+          </figure>
+          <figure class="figure">
+            <img src="assets/placeholder.svg" alt="Espaço para foto 4 da feira." loading="lazy">
+            <figcaption>Legenda da imagem 4 — troque por <code>assets/imagem-4.jpg</code>.</figcaption>
+          </figure>
+          <figure class="figure">
+            <img src="assets/placeholder.svg" alt="Espaço para foto 5 da feira." loading="lazy">
+            <figcaption>Legenda da imagem 5 — troque por <code>assets/imagem-5.jpg</code>.</figcaption>
+          </figure>
+          <figure class="figure">
+            <img src="assets/placeholder.svg" alt="Espaço para foto 6 da feira." loading="lazy">
+            <figcaption>Legenda da imagem 6 — troque por <code>assets/imagem-6.jpg</code>.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SLIDES ===================== -->
+    <section class="section" id="slides">
+      <div class="container">
+        <div class="callout">
+          <div>
+            <h2>Slides da apresentação</h2>
+            <p>O material usado no vídeo está disponível para download.</p>
+          </div>
+          <a class="btn btn-primary" href="assets/slides.pdf" download>Baixar slides (PDF)</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== RODAPÉ ===================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>SCC0213 · Metodologia de Pesquisa em Computação · ICMC-USP São Carlos</p>
+      <p>Página produzida como atividade de extensão a partir das apresentações da feira.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
