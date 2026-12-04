@@ -3,7 +3,7 @@
 **Duração-alvo:** 13 a 14 minutos (dentro do limite de 10 a 15)
 **Público:** alunos do ensino fundamental e médio, sem conhecimento prévio na área
 **Formato:** slides de apoio + rosto do apresentador visível o tempo todo (gravar em picture-in-picture ou com o apresentador ao lado do slide)
-**Base do conteúdo:** `site/index.html`, `felipe.html` e `descricao.md`
+**Base do conteúdo:** `docs/index.html`, `felipe.html` e `descricao.md`
 
 > Como usar este roteiro: o texto em bloco normal é a **fala**, para ser dita (não lida). Os quadros `[SLIDE]` indicam o que deve estar na tela e quando trocar. Os trechos em *itálico* são **indicações de cena**, não fala. Fale em ritmo de conversa, com pausas curtas nas perguntas. O texto foi calibrado para cerca de 2.000 palavras faladas, o que dá 13 a 14 minutos em ritmo natural.
 
@@ -314,7 +314,7 @@ Use uma identidade visual simples e consistente: fundo claro, uma cor de destaqu
 - [ ] **Duração entre 10 e 15 minutos.** Ensaie uma vez com cronômetro. Se passar de 15, corte detalhes dos temas, não a explicação do método.
 - [ ] **Linguagem para público externo.** Evite sigla sem explicação. Toda sigla que aparecer (TRI, RAG, FAIR) deve ser explicada em uma frase.
 - [ ] **Todos os 21 trabalhos citados.** Confira a lista G01 a G21.
-- [ ] **Slides exportados em PDF.** Salve como `site/assets/slides.pdf` e confira o link na página.
+- [ ] **Slides exportados em PDF.** Salve como `docs/assets/slides.pdf` e confira o link na página.
 - [ ] **QR code inserido no slide 21**, substituindo o espaço reservado, e link da página na descrição do vídeo.
 - [ ] **Vídeo no YouTube como "não listado"** e o link incorporado na seção `#video` do site.
 - [ ] **Link da página testado** antes de enviar a resposta ao e-mail.
