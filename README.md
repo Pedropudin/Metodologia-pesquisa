@@ -7,10 +7,12 @@ apresentadas na feira, vídeo, galeria de imagens e slides.
 ## Arquivos
 
 ```
-index.html          → todo o conteúdo da página
-style.css           → aparência (cores, fontes, layout)
-assets/
-  placeholder.svg   → imagem provisória usada nas galerias
+site/
+  index.html        → todo o conteúdo da página
+  style.css         → aparência (cores, fontes, layout)
+  assets/
+    placeholder.svg → imagem provisória usada nas galerias
+    slides.pdf      → slides para download
 ```
 
 ## O que já está pronto
@@ -24,13 +26,13 @@ assets/
 ## O que ainda falta trocar
 
 1. **Imagens** (seção `#galeria`)
-   - Coloque os arquivos em `assets/` (ex.: `assets/imagem-1.jpg`).
+   - Coloque os arquivos em `site/assets/` (ex.: `site/assets/imagem-1.jpg`).
    - Troque `src="assets/placeholder.svg"` pelo caminho da sua imagem e ajuste
      o texto `alt` e a legenda.
    - O mesmo vale para o esquema na seção `#o-que-e`.
 
 2. **Slides** (seção `#slides`)
-   - Salve o PDF como `assets/slides.pdf` (ou ajuste o link `href`).
+   - Salve o PDF como `site/assets/slides.pdf` (ou ajuste o link `href`).
 
 3. **Vídeo** (seção `#video`)
    - Já aponta para o vídeo da apresentação. Para trocar, copie o endereço de
@@ -39,16 +41,19 @@ assets/
 
 ## Como visualizar
 
-Basta abrir `index.html` no navegador. Também é possível rodar um servidor
-local simples:
+Basta abrir `site/index.html` no navegador. Também é possível rodar um servidor
+local simples a partir de `site/`:
 
 ```bash
+cd site
 python3 -m http.server 8000
 # depois abra http://localhost:8000
 ```
 
 ## Publicar no GitHub Pages
 
-1. Envie `index.html`, `style.css` e a pasta `assets/` para um repositório.
-2. No GitHub: *Settings* → *Pages* → escolha a branch `main` e a pasta `/root`.
+1. Envie os arquivos de `site/` para o repositório.
+2. No GitHub: *Settings* → *Pages* → escolha a branch `main` e a pasta `/site`
+   (GitHub Pages aceita apenas `/` ou `/docs`, então use um workflow de
+   deploy ou renomeie a pasta para `docs/`).
 3. O site fica em `https://SEU-USUARIO.github.io/NOME-DO-REPOSITORIO/`.

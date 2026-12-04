@@ -81,7 +81,7 @@ Publicar o método e os dados para que outros possam repetir e conferir.
 
 > Os princípios FAIR deixam os dados fáceis de achar e reaproveitar ([G05](#g05--por-que-não-basta-publicar-os-dados)).
 
-> **Imagem:** espaço reservado para um esquema do método científico (`assets/placeholder.svg`).
+> **Imagem:** espaço reservado para um esquema do método científico (`site/assets/placeholder.svg`).
 
 ---
 
@@ -225,12 +225,12 @@ Fotos e esquemas que ajudam a contar a história da atividade. Troque os arquivo
 
 | Imagem | Legenda |
 | --- | --- |
-| `assets/placeholder.svg` | Legenda da imagem 1 — troque por `assets/imagem-1.jpg`. |
-| `assets/placeholder.svg` | Legenda da imagem 2 — troque por `assets/imagem-2.jpg`. |
-| `assets/placeholder.svg` | Legenda da imagem 3 — troque por `assets/imagem-3.jpg`. |
-| `assets/placeholder.svg` | Legenda da imagem 4 — troque por `assets/imagem-4.jpg`. |
-| `assets/placeholder.svg` | Legenda da imagem 5 — troque por `assets/imagem-5.jpg`. |
-| `assets/placeholder.svg` | Legenda da imagem 6 — troque por `assets/imagem-6.jpg`. |
+| `site/assets/placeholder.svg` | Legenda da imagem 1 — troque por `site/assets/imagem-1.jpg`. |
+| `site/assets/placeholder.svg` | Legenda da imagem 2 — troque por `site/assets/imagem-2.jpg`. |
+| `site/assets/placeholder.svg` | Legenda da imagem 3 — troque por `site/assets/imagem-3.jpg`. |
+| `site/assets/placeholder.svg` | Legenda da imagem 4 — troque por `site/assets/imagem-4.jpg`. |
+| `site/assets/placeholder.svg` | Legenda da imagem 5 — troque por `site/assets/imagem-5.jpg`. |
+| `site/assets/placeholder.svg` | Legenda da imagem 6 — troque por `site/assets/imagem-6.jpg`. |
 
 ---
 
@@ -238,7 +238,7 @@ Fotos e esquemas que ajudam a contar a história da atividade. Troque os arquivo
 
 O material usado no vídeo está disponível para download.
 
-**[Baixar slides (PDF)](assets/slides.pdf)**
+**[Baixar slides (PDF)](site/assets/slides.pdf)**
 
 ---
 
