@@ -3,7 +3,7 @@
 **Duração-alvo:** 13 a 14 minutos (dentro do limite de 10 a 15)
 **Público:** alunos do ensino fundamental e médio, sem conhecimento prévio na área
 **Formato:** slides de apoio + rosto do apresentador visível o tempo todo (gravar em picture-in-picture ou com o apresentador ao lado do slide)
-**Base do conteúdo:** `docs/index.html`, `felipe.html` e `descricao.md`
+**Base do conteúdo:** `docs/index.html` (versão atual), `descricao.md` e as pesquisas apresentadas na feira
 
 > Como usar este roteiro: o texto em bloco normal é a **fala**, para ser dita (não lida). Os quadros `[SLIDE]` indicam o que deve estar na tela e quando trocar. Os trechos em *itálico* são **indicações de cena**, não fala. Fale em ritmo de conversa, com pausas curtas nas perguntas. O texto foi calibrado para cerca de 2.000 palavras faladas, o que dá 13 a 14 minutos em ritmo natural.
 
@@ -23,7 +23,7 @@
 | 8 | Tema: Ciência confiável e ética | 1:20 | 10:15 |
 | 9 | Tema: Imagens, sons e mundo real | 1:05 | 11:20 |
 | 10 | Tema: Educação | 0:55 | 12:15 |
-| 11 | Quatro ideias para levar | 1:00 | 13:15 |
+| 11 | O que fica depois da feira | 1:00 | 13:15 |
 | 12 | Fechamento e convite | 0:45 | 14:00 |
 
 ---
@@ -31,7 +31,7 @@
 ## 1. Abertura — 0:00 a 0:50
 
 **[SLIDE 1 — Capa]**
-Título: **Como cientistas da computação descobrem coisas?**
+Título: **Ciência não é opinião. É um caminho.**
 Subtítulo: Metodologia Científica em Computação · Feira de Extensão do ICMC-USP
 *Seu rosto já visível desde o primeiro segundo. Fundo escuro, título em destaque.*
 
@@ -41,7 +41,7 @@ Subtítulo: Metodologia Científica em Computação · Feira de Extensão do ICM
 >
 > Eu sou o Pedro, estudo Ciência da Computação no ICMC, na USP de São Carlos. Na Feira de Extensão deste ano, conversei com todos os grupos que apresentaram seus trabalhos para escolas da região. Foram vinte e uma pesquisas, feitas por mais de setenta estudantes.
 >
-> Neste vídeo, eu explico o que é Metodologia Científica em Computação e faço um panorama dessas pesquisas, sem complicação. Vamos juntos?
+> Neste vídeo, eu explico o que é Metodologia Científica em Computação e faço um panorama dessas pesquisas, sem complicação. A ideia central é simples: ciência não é opinião, é um caminho. Vamos percorrer esse caminho juntos?
 
 ---
 
@@ -49,9 +49,9 @@ Subtítulo: Metodologia Científica em Computação · Feira de Extensão do ICM
 
 **[SLIDE 2 — Ciência não é achismo]**
 Título: **"Acho que funciona" não é resposta.**
-À esquerda, texto curto e o destaque "Metodologia é o manual desse processo"; à direita, diagrama vertical com quatro etapas: pergunta → teste justo → medição → conclusão.
+À esquerda, a comparação **sem método × com método** e o destaque "Metodologia é o manual desse processo"; à direita, diagrama vertical com quatro etapas: pergunta → teste justo → medição → conclusão.
 
-> Ciência é um jeito organizado de responder perguntas. Em vez de dizer "eu acho que funciona", o cientista monta um teste justo, mede os resultados e mostra tudo para que outras pessoas possam conferir.
+> Ciência é um jeito organizado de responder perguntas. Sem método, a gente fica no "acho que funciona": testa uma vez, do jeito que dá, e não consegue repetir o resultado. Com método, a pergunta é clara, o teste pode ser refeito por outra pessoa, e os números e limites são declarados.
 >
 > Metodologia é o manual desse processo: os passos que fazem uma descoberta ser confiável. É a diferença entre "eu testei do jeito certo" e "eu testei de qualquer jeito e deu o que eu queria".
 
@@ -128,9 +128,9 @@ Texto: **FAIR** — Fácil de encontrar, Acessível, Interoperável, Reutilizáv
 ## 4. Como ler o panorama — 5:00 a 5:20
 
 **[SLIDE 13 — As 21 pesquisas em 6 temas]**
-Grade colorida com os seis temas (IA e linguagem; Computação e saúde; Segurança e segredos; Ciência e ética; Imagens e sons; Educação) e os códigos dos trabalhos (G01 a G21).
+Grade colorida com os seis temas e suas quantidades (4 + 3 + 3 + 5 + 3 + 3 = 21), além dos códigos dos trabalhos (G01 a G21).
 
-> Agora você já tem o manual. Vamos usar ele para olhar as vinte e uma pesquisas da feira, organizadas em seis grandes temas. Em cada um, eu conto o que o grupo quis descobrir e a lição de método que apareceu ali.
+> Agora você já tem o manual. Vamos usar ele para olhar as vinte e uma pesquisas da feira, organizadas em seis grandes temas. Em cada um, eu conto o que o grupo quis descobrir e a lição de método que apareceu ali. No fim, volto com as quatro ideias que ficaram de tudo isso.
 
 ---
 
@@ -138,7 +138,7 @@ Grade colorida com os seis temas (IA e linguagem; Computação e saúde; Seguran
 
 **[SLIDE 14 — IA e linguagem]**
 Quatro cartões: G01, G08, G12, G21.
-Destaque central: **"IA não é mágica: é matemática e padrões."**
+Destaque central: **"Entender a IA é o que permite usá-la com senso crítico."**
 
 > Primeiro tema: inteligência artificial e linguagem.
 >
@@ -150,7 +150,7 @@ Destaque central: **"IA não é mágica: é matemática e padrões."**
 >
 > O G21 pergunta como a IA sabe de qual "manga" você está falando: a fruta ou a da camisa? A resposta é o contexto. E como saber se dois "João Silva" são a mesma pessoa? A hipótese é juntar três pistas: nome, conexões e assunto.
 >
-> A lição: IA não é mágica. É matemática e padrões. Saber disso é o que te permite usá-la com senso crítico.
+> A lição: entender a matemática por trás da IA é o que te permite usá-la com senso crítico.
 
 ---
 
@@ -158,11 +158,11 @@ Destaque central: **"IA não é mágica: é matemática e padrões."**
 
 **[SLIDE 15 — Computação e saúde]**
 Três cartões: G03, G15, G16.
-Destaque: **"A máquina avisa; a pessoa decide."**
+Destaque: **"Tecnologia é meio, gente é o fim."**
 
 > Segundo tema: computação e saúde.
 >
-> O G03 é o da dengue. Eles juntaram dezesseis fontes de dados públicos das cidades de São Paulo. Na conta geral, os modelos pareciam ótimos. Mas, separando os casos, o acerto era de quase noventa por cento para prever a continuação de um surto e de só quarenta e sete por cento para prever o início. O número bonito escondia justamente o caso em que ainda dava para agir.
+> O G03 é o da dengue. Eles juntaram dezesseis fontes de dados públicos das cidades de São Paulo. Na conta geral, os modelos pareciam ótimos. Mas, separando os casos, o acerto era de quase noventa por cento para prever a continuação de um surto e de só quarenta e sete por cento para prever o início. O número geral escondia justamente o caso em que ainda dava para agir.
 >
 > O G15 é o Japiim, que consulta os dados oficiais antes de responder e até indica o posto de saúde mais próximo.
 >
@@ -192,7 +192,7 @@ Destaque: **"Proteger é esconder... mas com um preço."**
 
 **[SLIDE 17 — Ciência confiável e ética]**
 Cinco cartões: G05, G07, G09, G10, G14.
-Destaque: **"Número bonito engana."**
+Destaque: **"Dado sem contexto vira armadilha."**
 
 > Quarto tema, o mais importante para a nossa conversa: ciência confiável e ética.
 >
@@ -206,7 +206,7 @@ Destaque: **"Número bonito engana."**
 >
 > E o G14 são os caçadores de fake news, treinados com sete mil e duzentas notícias já checadas. Os detetives tropeçam em ironia e em assuntos novos. Ajudante, não juiz.
 >
-> A lição do tema: número bonito engana. Pesquisar é olhar além da média.
+> A lição do tema: dado sem contexto vira armadilha. Pesquisar é olhar além da média.
 
 ---
 
@@ -242,35 +242,35 @@ Destaque: **"Use a IA como tutor, não como cola."**
 
 ---
 
-## 11. Quatro ideias para levar — 12:15 a 13:15
+## 11. O que fica depois da feira — 12:15 a 13:15
 
-**[SLIDE 20 — Quatro ideias]**
+**[SLIDE 20 — O que fica depois da feira]**
 Quatro blocos, um por ideia, sem ícones.
 
-> Passando por vinte e uma pesquisas, quatro ideias apareceram em quase todas.
+> Passando por vinte e uma pesquisas, quatro ideias ficaram comigo.
 >
-> **Primeira: IA não é mágica.** São contas, padrões aprendidos e engenharia. Saber disso te ajuda a usar IA com senso crítico.
+> **Primeira: a pergunta vale mais que a ferramenta.** Os grupos usaram câmeras, sensores, criptografia, jogos e IA. O que une os trabalhos é uma pergunta bem escolhida: um recorte pequeno o bastante para caber num experimento.
 >
-> **Segunda: número bonito engana.** Um modelo pode acertar noventa por cento e falhar justamente no caso que importa, como a dengue que ainda não começou. Pesquisar é olhar além da média.
+> **Segunda: dado sem contexto vira armadilha.** Uma unidade de medida trocada derrubou uma sonda em Marte. Uma pista que só existe depois do resultado pode enganar um algoritmo. O significado dos dados faz parte do método.
 >
-> **Terceira: teste justo é tudo.** Treinar com o passado, testar com o que a IA nunca viu, mudar uma coisa por vez.
+> **Terceira: tecnologia é meio, gente é o fim.** A câmera ajuda o dentista a não sentir dor, o robô leva informação de saúde a quem precisa e o alerta protege quem trabalha na mina. O resultado só importa quando chega a uma pessoa.
 >
-> **Quarta: o humano confere.** Em quase todos os projetos, a máquina ajuda e quem decide é uma pessoa: o médico, o gestor, o operador, você.
+> **Quarta: explicar também é fazer ciência.** A feira existe porque a pesquisa precisa sair da sala e virar conversa. Quem consegue explicar para um aluno do ensino médio entendeu o próprio trabalho de verdade.
 
 ---
 
 ## 12. Fechamento e convite — 13:15 a 14:00
 
 **[SLIDE 21 — Encerramento]**
-Título: **Ciência é um jeito de olhar o mundo.**
+Título: **Ciência é um caminho.**
 Frase de fechamento, faixa "Curiosidade é o primeiro passo de toda pesquisa" e "Obrigado por assistir!".
 À direita, espaço reservado para o QR code da página, com a indicação de que o link também está na descrição do vídeo.
 
 > Metodologia científica não é um monte de regra chata para decorar. É um jeito de olhar o mundo e perguntar: "como eu posso ter certeza?". É o que permite uma sonda chegar em Marte, um drone perceber que está sendo enganado e um robô ajudar uma cidade a se preparar para a dengue.
 >
-> Na página do projeto, você encontra as vinte e uma pesquisas com mais detalhes, os links e os créditos de cada grupo. O endereço está na descrição e no QR code aqui na tela.
+> Na página do projeto, você encontra as vinte e uma pesquisas organizadas por tema, o vídeo e os slides. O endereço está na descrição e no QR code aqui na tela.
 >
-> Se alguma dessas perguntas te deixou curioso, ótimo: curiosidade é o primeiro passo de toda pesquisa. Obrigado por assistir!
+> Se alguma dessas perguntas te deixou curioso, ótimo: curiosidade é o primeiro passo de toda pesquisa. E se você conseguir explicar o que aprendeu para outra pessoa, melhor ainda: explicar também é fazer ciência. Obrigado por assistir!
 
 *Sorria, espere dois segundos em silêncio antes de cortar a gravação.*
 
@@ -282,8 +282,8 @@ Use uma identidade visual simples e consistente: fundo claro, uma cor de destaqu
 
 | Slide | Título | Elementos visuais |
 |---|---|---|
-| 1 | Como cientistas da computação descobrem coisas? | Capa azul do template com título, nome, matrícula, disciplina e data |
-| 2 | "Acho que funciona" não é resposta | quatro etapas: pergunta → teste justo → medição → conclusão |
+| 1 | Ciência não é opinião. É um caminho. | Capa azul do template com título, nome, matrícula, disciplina e data |
+| 2 | "Acho que funciona" não é resposta | comparação sem método × com método e as quatro etapas: pergunta → teste justo → medição → conclusão |
 | 3 | Na computação, o laboratório é o computador | três tópicos e faixa de destaque |
 | 4 | O ChatGPT ajuda a estudar? | dois cartões comparativos: resposta pronta (−17%) × dicas (empate) |
 | 5 | Os 7 passos de uma pesquisa | sete cartões numerados |
@@ -294,15 +294,15 @@ Use uma identidade visual simples e consistente: fundo claro, uma cor de destaqu
 | 10 | Passo 5 — Medir os resultados | 69% Japiim / G15 |
 | 11 | Passo 6 — Assumir os limites | "ajudante, não juiz" / G14 |
 | 12 | Passo 7 — Compartilhar | FAIR / G05 |
-| 13 | As 21 pesquisas em 6 temas | grade colorida com os 6 temas e G01 a G21 |
+| 13 | As 21 pesquisas em 6 temas | grade colorida com os 6 temas, as quantidades (4+3+3+5+3+3) e G01 a G21 |
 | 14 | IA e linguagem | G01, G08, G12, G21 |
 | 15 | Computação e saúde | G03, G15, G16 |
 | 16 | Segurança e segredos | G11, G13, G17 |
 | 17 | Ciência confiável e ética | G05, G07, G09, G10, G14 |
 | 18 | Imagens, sons e mundo real | G04, G18, G20 |
 | 19 | Educação | G02, G06, G19 |
-| 20 | Quatro ideias para levar | IA não é mágica / número engana / teste justo / humano confere |
-| 21 | Ciência é um jeito de olhar o mundo | frase de fechamento, agradecimento e QR code |
+| 20 | O que fica depois da feira | pergunta > ferramenta / dado sem contexto / tecnologia é meio / explicar é fazer ciência |
+| 21 | Ciência é um caminho | frase de fechamento, agradecimento e QR code |
 
 ---
 
@@ -312,7 +312,7 @@ Use uma identidade visual simples e consistente: fundo claro, uma cor de destaqu
 - [ ] **Áudio limpo.** Grave em local silencioso e teste o microfone antes. Áudio ruim reprova mais que imagem ruim.
 - [ ] **Iluminação no rosto.** Luz na frente, não atrás. Evite contraluz de janela.
 - [ ] **Duração entre 10 e 15 minutos.** Ensaie uma vez com cronômetro. Se passar de 15, corte detalhes dos temas, não a explicação do método.
-- [ ] **Linguagem para público externo.** Evite sigla sem explicação. Toda sigla que aparecer (TRI, RAG, FAIR) deve ser explicada em uma frase.
+- [ ] **Linguagem para público externo.** Evite sigla sem explicação. Toda sigla que aparecer (TRI, FAIR, GPS) deve ser explicada em uma frase.
 - [ ] **Todos os 21 trabalhos citados.** Confira a lista G01 a G21.
 - [ ] **Slides exportados em PDF.** Salve como `docs/assets/slides.pdf` e confira o link na página.
 - [ ] **QR code inserido no slide 21**, substituindo o espaço reservado, e link da página na descrição do vídeo.
